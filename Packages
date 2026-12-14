@@ -17,6 +17,25 @@ SHA1: 97ba1d6b6cde61ba31a32b96ecd8087ba62df766
 SHA256: de949fec92e27e7ff5341e0172445563f8c372f69f32d70c498c79ec13ecbb5d
 X-DebPush-File-Date: 2026-12-14T13:50:44Z
 
+Package: byg.iosios.net.calculatorhistory
+Version: 1.2
+Section: 系统增强
+Maintainer: 搬运工
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Installed-Size: 240
+Name: 计算器添加历史
+Author: Donato Fiore
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 让自带计算器可以查看历史计算过程和结果，非常不错的一款插件，大家可以试试！搬运工源，万古长青，永久免费，越狱必加！
+Filename: debs/byg.iosios.net.calculatorhistory_1.2_iphoneos-arm64.deb
+Size: 43782
+MD5sum: 5d135bff10ab31ebff58372e39406faa
+SHA1: 3337035237e417cb576cb85d2acf17587476f4cf
+SHA256: bccd7675978d313449254e014970d3e8e4e3faa4a1093d705a566e6fd11fc24b
+X-DebPush-File-Date: 2026-12-14T14:36:05Z
+
 Package: byg.iosios.net.denyphotoalbumsllld.rootless
 Version: 1.2.1
 Priority: optional
@@ -227,6 +246,25 @@ SHA1: 587079e4eb2062d4d28ba9856e2bada42dd4564f
 SHA256: 3e7a53219b430522e39ebea475157b5a123190b0bad1e46ec3bf8bdc3bb0ab91
 X-DebPush-File-Date: 2026-12-14T14:00:44Z
 
+Package: com.Axs.filzacrack
+Name: Filza Crack
+Depends: firmware (>= 15.0), mobilesubstrate
+Description: Filza解锁全部功能，请在官方源安装Filza。Netskao新更的版本，上架备份。
+Maintainer: Nets
+Author: Netskao
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.1-9
+Conflicts: com.netskao.filzacrack, netskao.filzacrack-rootless
+Icon: https://axs66.github.io/pro/icon/filza.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/filzacrack/js.json
+Filename: debs/com.axs.filzacrack_1.1-9_iphoneos-arm64.deb
+Size: 28804
+MD5sum: 030a1ddf372f6b822550d3a6e4cdcb6f
+SHA1: fbf227feb99602035f38a996af035a7d9936fd48
+SHA256: 260dce95397f44f06a756a6f8740a17024f2b7c8d4f541ca280652363da0aac0
+X-DebPush-File-Date: 2026-12-14T15:52:43Z
+
 Package: com.brend0n.qqmusicdesktoplyrics
 Name: DesktopLyrics
 Depends: mobilesubstrate, com.rpetrich.rocketbootstrap (>= 1.0.2) | firmware (>= 15.0), preferenceloader
@@ -263,24 +301,6 @@ MD5sum: 61dc35659d2222ee4a54a6e2bc034011
 SHA1: f057380b9e2b59cf2fdf57d99f4c3fdcbe04eaf3
 SHA256: 824f91323d753feaf50e131bfdf6b08851090f2d20be7835f50731e4a68507c7
 X-DebPush-File-Date: 2026-12-14T13:53:29Z
-
-Package: com.dao.filzacrack
-Name: Filza Crack(RootHide)
-Depends: firmware (>= 15.0), mobilesubstrate
-Description: Filza解锁全部功能，请在官方源安装Filza。Netskao新更的版本，上架备份；转换支持 roothide。
-Maintainer: Nets
-Author: Netskao
-Section: 嗨-工具
-Architecture: iphoneos-arm64e
-Version: 1.1-9
-Conflicts: com.netskao.filzacrack, netskao.filzacrack-rootless
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: debs/com.dao.filzacrack_1.1-9_iphoneos-arm64e.deb
-Size: 28916
-MD5sum: 780888e00f6a297ae56497c8a703e641
-SHA1: 32f92db6ca5cc095b25291484ff87a293263fd24
-SHA256: 370d022cefa5615f39acb2ed9f16627bc765c958f0279924fd7991c9f6abc698
-X-DebPush-File-Date: 2026-12-14T13:51:59Z
 
 Package: com.dao.tgextra
 Name: TGExtraFE(RootHide)
@@ -334,6 +354,40 @@ MD5sum: ec12becce7b358525f3072db39819134
 SHA1: d8efaa82ac1bd75fc04fa6e2f97314c5a39672c6
 SHA256: fd17a6297489f857968919576f3d70947ea888a8a62055eb0919a6c582aadcd0
 X-DebPush-File-Date: 2026-12-14T13:57:10Z
+
+Package: com.foxfort.skinnymenu
+Name: SkinnyMenu
+Depends: mobilesubstrate, com.foxfort.libfoxfortutils
+Description: Remove share and lookup from menu
+Maintainer: FoxfortMobile
+Author: FoxfortMobile
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 892
+Filename: debs/com.foxfort.skinnymenu_1.0.1_iphoneos-arm64.deb
+Size: 243398
+MD5sum: b4c7fc66b049671fc5c08afeadb36d52
+SHA1: 9c1bebdb366c004df344fddc897251073009098a
+SHA256: 73f787205768444c15e31c0626a39e1a2cf0428978052e49767fd66aaa27d153
+X-DebPush-File-Date: 2026-12-14T15:19:08Z
+
+Package: com.foxfort.skinnymenu
+Name: SkinnyMenu
+Depends: mobilesubstrate, com.foxfort.libfoxfortutils
+Description: Remove share and lookup from menu
+Maintainer: FoxfortMobile
+Author: FoxfortMobile
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 912
+Filename: debs/com.foxfort.skinnymenu_1.0.2_iphoneos-arm64.deb
+Size: 256920
+MD5sum: 188bd048098ffe22b3308a1bd267449f
+SHA1: 6edebbf6e9ce3bf7dae0fce0d63ba935cd877584
+SHA256: 6e7339d7db1cd199913485d40b49301d673a53e3343823a839a867dc77dfedb6
+X-DebPush-File-Date: 2026-12-14T15:19:03Z
 
 Package: com.hk.crane.cn.rl
 Version: 1.3.9-1
@@ -597,27 +651,23 @@ SHA1: 9ac15b2ad09f0be1aaa269f236eeb1101cf7bf06
 SHA256: 3bd54c0ee5c82f1f7f56df1d43d15061c46d919ff312fd3b317b3dedf119031a
 X-DebPush-File-Date: 2026-12-14T13:54:39Z
 
-Package: com.tigisoftware.filza64bits
-Name: Filza 文件管理器
+Package: com.tigisoftware.filza64bit
+Name: Filza File Manager 64-bit
 Recommends: zip, unzip, gzip, p7zip, unrar, xz-utils
-Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39, com.tigisoftware.filza64bit
-Description: Filza 文件管理器 RootHide 专用
- * 支持 RootHide Dopamine、BootStrap 半越狱
- * 支持解压打包 deb 插件
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 11+. This version only supports 64-bit devices
 Maintainer: TIGI Software
 Author: TIGI Software
-Section: RootHide
+Section: Utilities
 Architecture: iphoneos-arm64e
 Version: 4.0.1-4~roothide
 Pre-Depends: patches-com.tigisoftware.filza64bit(= 4.0.1-4~roothide)
-SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Filza/js.json
-Icon: https://TrollStoreX.Github.io/sileodepiction/Filza/icon.png
-Filename: debs/com.tigisoftware.filza64bits_4.0.1-4~roothide_iphoneos-arm64e.deb
-Size: 6970916
-MD5sum: 46bbea1723b62c27e10810562042539e
-SHA1: d2a6995632fee7c65f645e935ffd5cdfda8e5fd0
-SHA256: 4d86696f88752f031d455c6532041c01f6facec1e37a73eec15a3c0ec0f43f7b
-X-DebPush-File-Date: 2026-12-14T14:19:01Z
+Filename: debs/com.tigisoftware.filza64bit_4.0.1-4~roothide_iphoneos-arm64e.deb
+Size: 6972652
+MD5sum: 6391c39283f2cc45dcecf101228d4e28
+SHA1: 718d5c9bb34d0c749ca311e4917736804fe217ec
+SHA256: 35be3aa392b06cd7ed53dd3aa05bf5c3ddaa126ee692b33fba67321fc6cec28d
+X-DebPush-File-Date: 2026-12-14T15:09:01Z
 
 Package: com.udevs.dockx
 Name: DockX
@@ -653,6 +703,23 @@ MD5sum: cdbe25993f72394aa1dc730babdfb076
 SHA1: f8e47d769be77b379208a06332d930a246785213
 SHA256: d8c1a34c4d7bd3f331c28f12a84c000da5715602e908b5b9e6974bb26cabe485
 X-DebPush-File-Date: 2026-12-14T14:01:25Z
+
+Package: eg.anubistweaks.neatmenu
+Name: Neatmenu
+Description: Hide some buttons from text selection menu
+Maintainer: AnubisTweaks
+Author: AnubisTweaks
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 404
+Filename: debs/eg.anubistweaks.neatmenu_1.0.0_iphoneos-arm64.deb
+Size: 32720
+MD5sum: b24f6394ee6339537f3e06d113baafe0
+SHA1: 4365783d6350bd3b6a1e5013bc9defd250b0441a
+SHA256: c0f754a0dc17c1d3c900f2614ff5c80a6578bddc48988516033c53f39d204736
+X-DebPush-File-Date: 2026-12-14T16:26:03Z
 
 Package: ploosh.debstealer
 Name: DebStealer
