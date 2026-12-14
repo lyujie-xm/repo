@@ -690,19 +690,22 @@ SHA256: a8030df0d19128ee6e010396327f5dcabe0d31885615fab9234580398f46b826
 X-DebPush-File-Date: 2026-12-14T13:49:50Z
 
 Package: com.zqbb.savephotos
-Version: 1.1-1
-Architecture: iphoneos-arm64e
-Maintainer: zqbb
-Depends: mobilesubstrate
-Section: Tweaks
-Installed-Size: 72
+Name: Hello Snapper3
 Description: 全屏截图按钮增加(保存至相册)功能,超过7个按钮时UI补全至7个,强迫症福音~!!!
-Filename: debs/com.zqbb.HelloSnapper3_1.1-1.deb
-Size: 3738
-MD5sum: cdbe25993f72394aa1dc730babdfb076
-SHA1: f8e47d769be77b379208a06332d930a246785213
-SHA256: d8c1a34c4d7bd3f331c28f12a84c000da5715602e908b5b9e6974bb26cabe485
-X-DebPush-File-Date: 2026-12-14T14:01:25Z
+Maintainer: zqbb
+Author: zqbb
+Section: Tweaks
+Depends: mobilesubstrate
+SileoDepiction: https://rootless.002599.xyz/web/com.zqbb.savephotos
+Architecture: iphoneos-arm64e
+Version: 1.1-1
+Installed-Size: 72
+Filename: debs/com.zqbb.savephotos_1.1-1_iphoneos-arm64e.deb
+Size: 3296
+MD5sum: 1751150cd474aa50ff0f747272d0a6d8
+SHA1: d40c1bc63b1cb61cb3fd2dd18b5ea39ab9f606be
+SHA256: 42f539dc5c21251f0b5cdfd22d65496d73e1db34ee676f7f567c20f353199490
+X-DebPush-File-Date: 2026-12-14T17:53:02Z
 
 Package: eg.anubistweaks.neatmenu
 Name: Neatmenu
@@ -720,6 +723,47 @@ MD5sum: b24f6394ee6339537f3e06d113baafe0
 SHA1: 4365783d6350bd3b6a1e5013bc9defd250b0441a
 SHA256: c0f754a0dc17c1d3c900f2614ff5c80a6578bddc48988516033c53f39d204736
 X-DebPush-File-Date: 2026-12-14T16:26:03Z
+
+Package: ellekit
+Name: ElleKit
+Version: 1.2-3
+Architecture: iphoneos-arm64e
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Breaks: com.opa334.libsandy (<= 1.1.6-3)
+Author: Evelyn
+Section: Tweak Injection
+Priority: optional
+Icon: https://ellekit.space/logos/logo.png
+Description: ElleKit tweak injection libraries and loader
+Filename: debs/ellekit_1.2-3_iphoneos-arm64e.deb
+Size: 127496
+MD5sum: 2473c5e45b18fbb060dce0d12e141431
+SHA1: 47c2d19c67ea5189d5d75e67083fdd475b6e6e97
+SHA256: 741d3ffd332290c12b06a28f12e79443132203876d5539c7dd92ad18ab6a14d3
+X-DebPush-File-Date: 2026-12-14T17:54:53Z
+
+Package: jp.dcsyhi.zetsu
+Version: 1.6.6
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: Dcsyhi <dcsyhi1998@gmail.com>
+Author: Dcsyhi <dcsyhi1998@gmail.com>
+Installed-Size: 15227
+Depends: mobilesubstrate,firmware (>=15.0),preferenceloader,com.opa334.ccsupport
+Name: Zetsu
+Description: Multitasking on iOS15 - iOS26.
+Icon: https://img.chariz.cloud/icon/zetsu/icon@3x.png
+Depiction: https://chariz.com/get/zetsu
+Tag: compatible_min::ios15.0
+Filename: debs/jp.dcsyhi.zetsu_1.6.6_iphoneos-arm64.deb
+Size: 13156708
+MD5sum: 30aec46177527b4834a400e884b76c1b
+SHA1: 52f985a884f8126dba2b19d2d241e283895371a9
+SHA256: 4f80c4d57759f3340a49def8228d9fc45295a036ca28ad12cb9420b64fecc0b6
+X-DebPush-File-Date: 2026-12-14T17:43:12Z
 
 Package: ploosh.debstealer
 Name: DebStealer
@@ -739,6 +783,48 @@ MD5sum: f5a61a0313fcacbc7b161cd5ad90e6c2
 SHA1: 51b764b281efbe9ab429b29b252b65bb5216d7b4
 SHA256: eac4bbad7277d7d8b40e6ced033dee81ffa1a4c953aed03523b9e337259b61e9
 X-DebPush-File-Date: 2026-12-14T14:03:39Z
+
+Package: preferenceloader
+Name: PreferenceLoader
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Description: load preferences in style
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Author: Dhinak G <dhinak@dhinak.net>
+Section: System
+dev: dhinakg
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=preferenceloader2Data
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=preferenceloader2Data
+Tag: role::hacker, purpose::library
+Version: 2.2.8
+Installed-Size: 386
+Filename: debs/preferenceloader_2.2.8_iphoneos-arm64.deb
+Size: 19202
+MD5sum: a7c35259aeb9dd584ca61c6bfd4774b2
+SHA1: dc3c9e769f3ca77af8a4daa1ef0b5ce0154d2cde
+SHA256: b8b934b4c1d2da649044997f01b7bf995afbdb732e653b2b35368deb354e1882
+X-DebPush-File-Date: 2026-12-14T17:55:02Z
+
+Package: ws.hbang.common
+Name: Cephei Tweak Support
+Depends: firmware (>= 15.0)
+Description: Support library for tweaks
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Author: HASHBANG Productions <support@hbang.ws>
+Section: Development
+Icon: https://img.chariz.cloud/icon/cephei/icon@3x.png
+Depiction: https://chariz.com/get/cephei
+Support: https://hashbang.productions/support/
+Tag: role::developer, compatible_min::ios15.0
+Architecture: iphoneos-arm64e
+Version: 2.0-51
+Installed-Size: 3260
+Filename: debs/ws.hbang.common_2.0-51_iphoneos-arm64e.deb
+Size: 314500
+MD5sum: ca447941a3cbcd77700d08e49c88cf81
+SHA1: d46c7054fa51fd25ced2298c55d59daa1bb6ec52
+SHA256: 0be95349c8cdf968f15c705b9ebea59e229e630d30054564a5ec9411e8a5458b
+X-DebPush-File-Date: 2026-12-14T17:55:12Z
 
 Package: xyz.cypwn.filzaswipeselect
 Version: 0.0.4
