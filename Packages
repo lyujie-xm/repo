@@ -1,3 +1,62 @@
+Package: byg.iosios.net.betterccbrightness
+Version: 1.0.2
+Section: 杂七杂八
+Maintainer: 搬运工
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Architecture: iphoneos-arm64
+Installed-Size: 304
+Name: BetterCCBrightness亮度增强-Rootless
+Author: level3tjg
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: Add more controls to the expanded brightness CC module为控制中心亮度模块，拓展出很多功能，插件无设置项，安装注销即生效！长按控制中心亮度模块出来界面！
+Filename: debs/byg.iosios.net.betterccbrightness_1.0.2_iphoneos-arm64.deb
+Size: 70998
+MD5sum: b1f6680ead1f9839c48516d9223c0a8e
+SHA1: 97ba1d6b6cde61ba31a32b96ecd8087ba62df766
+SHA256: de949fec92e27e7ff5341e0172445563f8c372f69f32d70c498c79ec13ecbb5d
+X-DebPush-File-Date: 2026-12-14T13:50:44Z
+
+Package: byg.iosios.net.denyphotoalbumsllld.rootless
+Version: 1.2.1
+Priority: optional
+Section: 系统增强
+Maintainer: 搬运工
+Depends: mobilesubstrate, firmware (>= 10.0), preferenceloader
+Architecture: iphoneos-arm64
+Installed-Size: 709
+Name: DenyPhotoAlbums相册增强-Rootless
+Author: CydiaGeek
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 系统照片增强，隐藏多个自定义选项，感谢巨魔商店M哥汉化分享！感谢有你，温暖春风！比官方高0.01个版本是因为之前已经上架修复版，这次是跟着官方更新汉化！
+Filename: debs/byg.iosios.net.denyphotoalbumsllld.rootless_1.2.1_iphoneos-arm64.deb
+Size: 121982
+MD5sum: 347f1107253ebac3153af0813656facd
+SHA1: df5f96def9e779a1e0585aec26dc044d362aab1d
+SHA256: 28b7b3c658e6e422bd692ea5192dff8b76d8f94cbd3d88cd4244f2f771b902a6
+X-DebPush-File-Date: 2026-12-14T13:48:46Z
+
+Package: byg.iosios.net.Flex3
+Version: 1:3~Beta61
+Section: 系统增强
+Maintainer: 搬运工
+Depends: mobilesubstrate, firmware (>= 9.0)
+Conflicts: Flexpackage, Flexpackagebeta, com.fuyuchi.flex, Flex2packagebeta, Flex2package,  com.fuyuchi.flex2, Flex2Blackpackagebeta, com.johncoates.Flex3, Flex3FeatureCatalog, byg.iosios.net.Flex3beta
+Replaces: Flexpackage, Flexpackagebeta, com.fuyuchi.flex, Flex2packagebeta, Flex2package,  com.fuyuchi.flex2, Flex2Blackpackagebeta, com.johncoates.Flex3, Flex3FeatureCatalog, Flex3ToolsOnly
+Architecture: iphoneos-arm64
+Name: Flex 3 Beta程序修改器-Rootless
+Author: John Coates
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: Develop your own tweaks and share them on the Flex Community Cloud作者今天刚维护更新的61beta-Rootless版本，兄弟们冲吧，如果打开闪退的话就进入系统设置里的显示与亮度，关闭粗体显示！免费账号每天可下载2个补丁，此账号可无限下载！sundasheng521@qq.com密码7758521a
+Filename: debs/byg.iosios.net.flex3_1_3~Beta61_iphoneos-arm64.deb
+Size: 20946550
+MD5sum: 99cda0d68b6b245d7f47a67094a65b58
+SHA1: 7d9cdd13e1164b341af962fd1bf00d8586e26fdd
+SHA256: 7ee8a21983866e14e7961f982edd05e7acc2f3985921beb967dfe29be7453ea7
+X-DebPush-File-Date: 2026-12-14T13:59:42Z
+
 Package: byg.iosios.net.onesettings
 Version: 2.2.1
 Section: 杂七杂八
@@ -17,4 +76,635 @@ MD5sum: 49782b4095dcefff6f0f299ce1e3d953
 SHA1: 06e311edc6d9aa1a7b7bdb84c04a02ea04593af1
 SHA256: cfea2230c84a1ee36d24d5691bb8c1fb0f078a3560c86dde561586e21c086881
 X-DebPush-File-Date: 2026-12-14T12:48:48Z
+
+Package: byg.iosios.net.pullclearnc
+Version: 1.1-8
+Section: 系统增强
+Maintainer: 搬运工
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64
+Installed-Size: 168
+Name: PullClear下拉清理通知-Rootless
+Author: Netskao
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: Notifications page quick drop down to clean up all notifications通知栏快速下拉即可清理通知，并显示清理成功几条。
+Filename: debs/byg.iosios.net.pullclearnc_1.1-8_iphoneos-arm64.deb
+Size: 10320
+MD5sum: e19dd6684286b21f26c847d8aa5ab97c
+SHA1: dafeaecb41082bba9f2975b9151681f5afa14e7e
+SHA256: 297c9699e834751c02c85c3341897b880cbb1bd31d88ea138f31c3298f3c3c98
+X-DebPush-File-Date: 2026-12-14T13:50:38Z
+
+Package: byg.iosios.net.sogouinput.rootless
+Version: 0.1-2
+Section: 软件破解
+Maintainer: 搬运工
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Installed-Size: 168
+Name: 搜狗输入法内购破解-Rootless
+Author: IOSign
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 输入法皮肤内购破解，多款付费皮肤随心购！搬运工源iOSign免费首发，全网第一发此插件支持多巴胺越狱！如需转载请备注搬运工源byg.iosios.net，谢谢！使用方法“点击购买皮肤，出现弹窗时，取消即可！搬运工源，搬你所想！
+Filename: debs/byg.iosios.net.sogouinput.rootless_0.1-2_iphoneos-arm64.deb
+Size: 5032
+MD5sum: c5e23de79861eae7662099bb35a173e8
+SHA1: 251e407048465c42a5e5a6dfbe12bc54e8d939b3
+SHA256: 74a73b8dcfd6d05ba6372b843d0ac6c476a1f35ec2601407757be3de01c2648f
+X-DebPush-File-Date: 2026-12-14T13:55:06Z
+
+Package: cn.llld.biaoji
+Name: 截图标记-rootless
+Author: 来了老弟 X: h_h_x_t
+Description: 给Snapper 或stayShot插件增加标记功能，快速对图进行箭头，打码，复制，方块，涂鸦，保存，高亮，文字等，免去了装第三方软件或者跳转程序的繁琐，14-17可用，改屏幕图标在插件目录下Library/MobileSubstrate/DynamicLibraries/biaoji/pencil.tip.crop.circle.png，设置里图标名为Settings-biaoji.png
+Depends: mobilesubstrate
+Maintainer: 来了老弟 X: h_h_x_t
+Section: rootless插件
+Architecture: iphoneos-arm64
+Version: 2.0-1+debug
+Installed-Size: 328
+Filename: debs/cn.llld.biaoji_2.0-1+debug_iphoneos-arm64.deb
+Size: 75620
+MD5sum: b32b41b91d99889e26bd076db2cf6920
+SHA1: a086ba9fbe24c864096b989919ea39dd9b985248
+SHA256: 37ec92e91610b4394c66728e3fda659f80cfc453958cf9aab1ccfa533d3ec1a3
+X-DebPush-File-Date: 2026-12-14T14:09:10Z
+
+Package: cn.llld.flexcopy
+Name: Flex3Copy-rootless
+Description: Specifically customized for Flex3, long press to copy the description or popup content, combined with translation tools or software, making it convenient for you to understand languages you don't know.（专门为Flex3定制，长按描述或者弹窗复制内容，配合翻译工具或者软件，方便你去了解不懂的语言）
+Maintainer: 来了老弟
+Author: 来了老弟
+Section: rootless插件
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 168
+Filename: debs/cn.llld.flexcopy_1.0_iphoneos-arm64.deb
+Size: 4704
+MD5sum: 18ececbfb6e086aa0d09d134fda71eab
+SHA1: f09b52056c76f1355957c20ceba5ae714f0f8a91
+SHA256: cff2d5b7e191e8a67fa0370a297a9d44e2bdcb35546d30ceb8ca4c825cee2740
+X-DebPush-File-Date: 2026-12-14T13:43:29Z
+
+Package: codes.aurora.kayokos
+Name: Kayoko 剪切板
+Description: iOS 剪切板插件
+ * 功能丰富的剪切板管理器
+ * 基于「乌龙工作室」版本进行修改
+Maintainer: mlgm
+Author: mlgm
+Section: 乌龙工作室
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Architecture: iphoneos-arm64
+Version: 4.8.1
+Installed-Size: 3156
+icon: https://TrollStoreX.Github.io/sileodepiction/Kayoko/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Kayoko/js.json
+Conflicts: codes.aurora.kayoko, com.dao.kayoko, byg.iosios.net.kayoko, xyz.cypwn.kayoko,com.mlgm.kayoko
+Filename: debs/codes.aurora.kayokos_4.8.1_iphoneos-arm64.deb
+Size: 690392
+MD5sum: 603bc1db45c04ba1fa7e21d411a81a06
+SHA1: 634647e74b28e02a59d61c385a5119ce1861e819
+SHA256: d7ebbdb69de4ff9cabb3f567737943a2c0a9691fb75a7a9dfeaeb3936ee77198
+X-DebPush-File-Date: 2026-12-14T13:56:54Z
+
+Package: com.25mao.leftpan.rootless
+Version: 2.0
+Priority: optional
+Section: Rootless
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>=1.0.4)
+Architecture: iphoneos-arm64
+Name: 左滑返回-Rootless
+Author: Mao
+Filename: debs/com.25mao.leftpan.rootless_2.0_iphoneos-arm64.deb
+Size: 34636
+MD5sum: 10aec6a53eef60ad032f5946bc78890e
+SHA1: d385e0b73eb699f6c6e87188f4316ac1fff88feb
+SHA256: 986c40d36cb0b07aaca96ec63a5da36fd0b4c9c8189cd67fc7591765644ebcd3
+X-DebPush-File-Date: 2026-12-14T14:00:05Z
+
+Package: com.82flex.noredirects
+Name: No Redirect 禁字诀
+Description: 阻止指定的应用重定向到 App Store、Safari 或其他应用。
+ * Stop specified apps from redirecting to App Store, Safari or other apps.
+Maintainer: Lessica <82flex@gmail.com>
+Author: Lessica <82flex@gmail.com>
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate, com.opa334.altlist, com.opa334.libsandy
+Architecture: iphoneos-arm64
+Version: 1.3
+Installed-Size: 468
+icon: https://TrollStoreX.Github.io/sileodepiction/NoRedirect/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/NoRedirect/js.json
+Conflicts: com.82flex.noredirect
+Filename: debs/com.82flex.noredirects_1.3_iphoneos-arm64.deb
+Size: 44248
+MD5sum: 7decf0db8b5b7e3650e88092ed6e65bd
+SHA1: 1abcee55cafe31a48817237835392bcf464ffbef
+SHA256: fb8590c8b57e1a66e8960c7a3f78429ed35135e267b24c98b6f2556af919d6aa
+X-DebPush-File-Date: 2026-12-14T13:54:44Z
+
+Package: com.axs.debpush
+Name: DebPush
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
+Maintainer: Axs
+Author: Axs
+Section: Axs-Tweaks
+Depends: firmware (>= 15.0), dpkg
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-26
+Installed-Size: 740
+Filename: debs/com.axs.debpush_5.2.0-26_iphoneos-arm64.deb
+Size: 138980
+MD5sum: 2255ce043d4f169da8882b350128c441
+SHA1: 587079e4eb2062d4d28ba9856e2bada42dd4564f
+SHA256: 3e7a53219b430522e39ebea475157b5a123190b0bad1e46ec3bf8bdc3bb0ab91
+X-DebPush-File-Date: 2026-12-14T14:00:44Z
+
+Package: com.brend0n.qqmusicdesktoplyrics
+Name: DesktopLyrics
+Depends: mobilesubstrate, com.rpetrich.rocketbootstrap (>= 1.0.2) | firmware (>= 15.0), preferenceloader
+Description: Show lyrics anywhere
+Maintainer: Brend0n <brendonjkding@126.com>
+Author: Brend0n <brendonjkding@126.com>
+Section: Tweaks
+Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.qqmusicdesktoplyrics
+SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.qqmusicdesktoplyrics/depiction.json
+Architecture: iphoneos-arm64e
+Version: 0.3.9~b1
+Installed-Size: 2540
+Filename: debs/com.brend0n.qqmusicdesktoplyrics_0.3.9~b1_iphoneos-arm64e.deb
+Size: 575294
+MD5sum: b18c5ac73c48c7502f8a7a66c61d606e
+SHA1: 941a603bc5da3def989a041133e0966950856c73
+SHA256: 8efc4e0245cf247cd768ef59f0232e50a46f0628d220d048899ea4fbb918c681
+X-DebPush-File-Date: 2026-12-14T13:51:40Z
+
+Package: com.dao.appstoretroller
+Name: AppStoreTroller(RootHide)
+Description: 伪装成合适的iOS版本，并获取需高iOS版本的应用。
+Maintainer: Mineek
+Author: Mineek
+Section: 嗨-工具
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: dev.mineek.appstoretroller
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Installed-Size: 524
+Filename: debs/com.dao.appstoretroller_0.1.2_iphoneos-arm64e.deb
+Size: 20270
+MD5sum: 61dc35659d2222ee4a54a6e2bc034011
+SHA1: f057380b9e2b59cf2fdf57d99f4c3fdcbe04eaf3
+SHA256: 824f91323d753feaf50e131bfdf6b08851090f2d20be7835f50731e4a68507c7
+X-DebPush-File-Date: 2026-12-14T13:53:29Z
+
+Package: com.dao.filzacrack
+Name: Filza Crack(RootHide)
+Depends: firmware (>= 15.0), mobilesubstrate
+Description: Filza解锁全部功能，请在官方源安装Filza。Netskao新更的版本，上架备份；转换支持 roothide。
+Maintainer: Nets
+Author: Netskao
+Section: 嗨-工具
+Architecture: iphoneos-arm64e
+Version: 1.1-9
+Conflicts: com.netskao.filzacrack, netskao.filzacrack-rootless
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.dao.filzacrack_1.1-9_iphoneos-arm64e.deb
+Size: 28916
+MD5sum: 780888e00f6a297ae56497c8a703e641
+SHA1: 32f92db6ca5cc095b25291484ff87a293263fd24
+SHA256: 370d022cefa5615f39acb2ed9f16627bc765c958f0279924fd7991c9f6abc698
+X-DebPush-File-Date: 2026-12-14T13:51:59Z
+
+Package: com.dao.tgextra
+Name: TGExtraFE(RootHide)
+Description: 支持Telegram、Swiftgram等的多功能插件，能保存频道限制下载文件、禁用广告等；三指长按（建议在“设置”页面）手势打开设置；或底部「设置」—>长按倒数第三个按钮打开插件；如果打不开，先把语言切换自带的英文或者香港中文等—>再长按倒数第三个按钮。
+Maintainer: choco/waruhachi/TheWinner02/thewinner0217/daodao
+Author: choco/waruhachi/TheWinner02/thewinner0217/daodao
+Section: 嗨-工具
+Conflicts: com.choco.tg
+Architecture: iphoneos-arm64e
+Version: 1.3-3
+Filename: debs/com.dao.tgextra_1.3-3_iphoneos-arm64e.deb
+Size: 6113368
+MD5sum: 24da468795088d8e3cfed640a2b81ce2
+SHA1: 73e308de224b73c7e3a78a52a6088b9a4e91e8ca
+SHA256: 6debe3c8c8311077f5de886ad26424faf720d7dafb5b7b059234c9c2622ae764
+X-DebPush-File-Date: 2026-12-14T13:59:56Z
+
+Package: com.dao.trollstore.cn
+Name: TrollStore 简体中文包(RootHide)
+Depends: mobilesubstrate
+Description: TrollStore 和 TrollStore Lite 的简体中文包。
+Maintainer: 妖刀
+Author:妖刀
+Section: 嗨-汉化
+Conflicts: com.qms.trollstore.cn, com.hk.trollstore.cn, com.hk.trollstore.cn.rl
+Architecture: iphoneos-arm64e
+Version: 2.1
+Installed-Size: 184
+Filename: debs/com.dao.trollstore.cn_2.1_iphoneos-arm64e.deb
+Size: 15226
+MD5sum: 4cc786580a046f43c3d05a1cbd7a1b79
+SHA1: ad7d3f25481963f4835ac137d27aa5bdea69b936
+SHA256: 6ace754a292d0b870ffe18a994aab4ae5c0082b01306bae9b866ac0399e8fa2c
+X-DebPush-File-Date: 2026-12-14T13:54:55Z
+
+Package: com.daodao.goodwifi
+Name: GoodWiFi(RootHide)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
+Description: 更好的 WiFi 配置，查看 WiFi 信道、加密方式和密码、信号值，去除 RSSI 限制，显示 MAC 地址等；简体中文优化版。
+Maintainer: daodao
+Author: julioverne & daodao
+Section: 嗨-工具
+Conflicts: com.julioverne.goodwifi, com.qms.goodwifi, com.hk.goodwifi, com.daodao.goodwifi16
+SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/goodwifi/js.json
+Architecture: iphoneos-arm64e
+Version: 1.7.5
+Installed-Size: 500
+Filename: debs/com.daodao.goodwifi_1.7.5_iphoneos-arm64e.deb
+Size: 71792
+MD5sum: ec12becce7b358525f3072db39819134
+SHA1: d8efaa82ac1bd75fc04fa6e2f97314c5a39672c6
+SHA256: fd17a6297489f857968919576f3d70947ea888a8a62055eb0919a6c582aadcd0
+X-DebPush-File-Date: 2026-12-14T13:57:10Z
+
+Package: com.hk.crane.cn.rl
+Version: 1.3.9-1
+Section: 嗨-汉化
+Maintainer: 妖刀
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Name: Crane 中文修复包(RootHide)
+Author: 妖刀
+Description: Crane 中文修复包(RootHide)。
+Filename: debs/com.hk.crane.cn.rl_1.3.9-1_iphoneos-arm64e.deb
+Size: 11528
+MD5sum: cfd986277edf9abe7413ab3eb207308f
+SHA1: 2e9fdcad5a561420cfad736aedc705c1627adc9e
+SHA256: 579d72bf726c86a1a3deb3d5562b4b149e5596400f62b4a617bdeaf2985458c5
+X-DebPush-File-Date: 2026-12-14T13:50:59Z
+
+Package: com.hk.hsqa.cn.rl
+Version: 1.6.5
+Section: 嗨-汉化
+Maintainer: Mo
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Name: Home Screen Quick Actions 简体中文包(rootless)
+Author: Mo
+Description: Home Screen Quick Actions 简体中文包(rootless)。
+Filename: debs/com.hk.hsqa.cn.rl_1.6.5_iphoneos-arm64.deb
+Size: 2528
+MD5sum: 0a6ffa80ac2e6090e12c29655ab52794
+SHA1: 92f0158a6898911c68867d77a58d90cabf3cf59e
+SHA256: b8e5020407d49b1026c4e04da8d43bc5566b34262aee6785309907f63598e2dd
+X-DebPush-File-Date: 2026-12-14T13:53:20Z
+
+Author: opa334
+Architecture: iphoneos-arm64
+Description: 为应用程序提供多个容器，账号多开神器。
+Maintainer: opa334
+Version: 1.3.14-6
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.5), com.opa334.libsandy, com.hk.crane.cn.rl, com.opa334.libundirect (>= 1.1.4) | firmware (<< 14.0)
+Name: Crane(rootless)
+Section: 嗨-系统
+Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices, com.opa334.crane
+Package: com.hk.rootless.crane
+Filename: debs/com.hk.rootless.crane_1.3.14-6_iphoneos-arm64.deb
+Size: 571396
+MD5sum: eaaf11a64cd26c96da16c08ed42254b0
+SHA1: dbe7320637137c8457237ee2d99a129e005da059
+SHA256: 1212789daebac0db7e281d549629607b4cdea59588f960b3ded13545bbf36a91
+X-DebPush-File-Date: 2026-12-14T13:53:37Z
+
+Package: com.hk.zetsu.cn.rl
+Version: 1.6.1
+Section: 嗨-汉化
+Maintainer: 妖刀
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Name: Zetsu 简体中文包(RootHide)
+Author: 妖刀
+Description: Zetsu 简体中文包(RootHide)。
+Filename: debs/com.hk.zetsu.cn.rl_1.6.1_iphoneos-arm64e.deb
+Size: 12488
+MD5sum: 982898e8da73ef8e6ea41f797f21f481
+SHA1: c84fd15bdd01a0b339bf96d5076d92fcf8912dc4
+SHA256: 3714e5f5f68ca7abbfe7cad90ac3519a6eaafe4f57f33863b1b6148b7f857661
+X-DebPush-File-Date: 2026-12-14T13:55:00Z
+
+Package: com.icraze.noticopy15
+Name: NotiCopy15
+Description: Tap a notification with two fingers to copy its text. Hold with two fingers to copy its title.
+Maintainer: iCraze
+Author: iCraze
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 1.1
+Installed-Size: 168
+Filename: debs/com.icraze.noticopy15_1.1_iphoneos-arm64.deb
+Size: 5734
+MD5sum: c2caf8a4e1e3269c7cb5d84d70bee64f
+SHA1: e177e4f8fa646004163ca1656a09fa2b26386ed7
+SHA256: 3a285368cf8466800114d9d6f1ef25859039b7e961ad3cf5ad2263bbdc26a4d3
+X-DebPush-File-Date: 2026-12-14T13:52:44Z
+
+Package: com.iosdump.filzacarplugins
+Name: FilzaCarPlugin
+Description: Filza 增强插件
+ * 提取与修改 Assets.car 资源文件
+ * 使用：长按 .car 文件，菜单中点击“打开方式”
+Maintainer: iosdump
+Author: iosdump
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 10644
+Conflicts: com.iosdump.filzacarplugin
+Icon: https://TrollStoreX.Github.io/sileodepiction/FilzaCarPlugin/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/FilzaCarPlugin/js.json
+Filename: debs/com.iosdump.filzacarplugins_1.0.0_iphoneos-arm64.deb
+Size: 5351396
+MD5sum: 508dd34a3ee2182881cdda0e541dc758
+SHA1: 533914441da17619d222fe90d043e149a86f0c7a
+SHA256: 8eedc8b0594ba9e276cd9ede835fbb5a0a974fa1e931b88aa07ab1c9bc2576d7
+X-DebPush-File-Date: 2026-12-14T13:54:30Z
+
+Package: com.jontelang.snapper3
+Name: Snapper 3
+Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Conflicts: com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Description: Pin screenshots on the screen.
+Maintainer: Jonathan Winger-lang
+Author: Jonathan Winger-lang
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.2.1
+Installed-Size: 4148
+Filename: debs/com.jontelang.snapper3_1.2.1_iphoneos-arm64.deb
+Size: 1031448
+MD5sum: 00e6353fd25460f7844e9270736041b1
+SHA1: 63c811350aaec6eab132af1631d2f73d3b685e43
+SHA256: f946eab92072caea88f8e6f046589fff7ce3f905c376acf4f266f1b175f08419
+X-DebPush-File-Date: 2026-12-14T13:53:52Z
+
+Package: com.lclrc.controltab
+Name: ControlTab - 控制Safari标签页
+Description: tweak for Safari
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Conflicts: com.chr1s.newtab
+Depends: mobilesubstrate (>= 0.9.5000)
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.lclrc.controltab/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 168
+Filename: debs/com.lclrc.controltab_1.0_iphoneos-arm64.deb
+Size: 6112
+MD5sum: 99fdb6bf17f0be5fb441b6f76c9e77a5
+SHA1: deafe2721eb678d28bfe0074980a55e369a1ab31
+SHA256: 5fafffcff06e2fd5623738c4312556178318afcb89b13aa9cf4ef78c42bc91a6
+X-DebPush-File-Date: 2026-12-14T13:49:11Z
+
+Package: com.lclrc.exacttime
+Name: ExactTime - 给个准确时间，OK？
+Depends: mobilesubstrate
+Conflicts: com.gilshahar7.exacttimemail, com.gilshahar7.exacttimephone, com.gilshahar7.exacttimemessages
+Description: 在通知、信息、电话、邮箱中显示准确时间，闹钟中显示剩余时间。Shows the exact time of notifications, messages, calls and emails, and show remain time of alarms.
+Maintainer: SquidForce
+Author: gilshahar7, SquidForce
+Section: Tweaks
+Icon: file:///var/jb/Library/PreferenceBundles/ExactTimeprefs.bundle/ExactTime@3x.png
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.lclrc.exacttime/depiction.json
+Architecture: iphoneos-arm64
+Version: 2.0.4
+Installed-Size: 1284
+Filename: debs/com.lclrc.exacttime_2.0.4_iphoneos-arm64.deb
+Size: 99490
+MD5sum: 883f2bd82dbfff0d032c42bf8b8c64de
+SHA1: b50bad8aa0505fb4121e6211ea8312d6ea8faf4c
+SHA256: e3f4ee600e88e312cbb0461327674c4866db572fdaf74fd060392d3259f36079
+X-DebPush-File-Date: 2026-12-14T13:49:06Z
+
+Package: com.lclrc.hammerit
+Name: Hammer It
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
+Description: Control your text or translate as you wish.
+Maintainer: lclrc(SquidForce)
+Author: lclrc(SquidForce)
+Section: Tweaks
+Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
+Architecture: iphoneos-arm64
+Version: 1.7.1
+Installed-Size: 3808
+Filename: debs/com.lclrc.hammerit_1.7.1_iphoneos-arm64.deb
+Size: 977980
+MD5sum: b4947ce9d7641779da10ae35cdc3f9cd
+SHA1: fa81f24f85f93e3a40e6c266d3e6709e279ba061
+SHA256: 47ad012cd3c299b27cac3fce18cbd48a5e487e85bdfadada1b798102edff07cc
+X-DebPush-File-Date: 2026-12-14T14:00:34Z
+
+Package: com.lenglengyu.debrepacker-roothide
+Name: DebRepacker可视化重打包-Roothide
+Description: 列出全部已安装deb，可视化多选并在设备本地重打包。适用于Roothide越狱（iOS 15+）。
+Maintainer: lenglengyu <lenglengyu@126.com>
+Author: lenglengyu
+Section: Utilities
+Depends: firmware (>= 15.0)
+Sileodepiction: https://repo.lenglengyu.top/packageInfo/debrepackersileo
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 348
+Filename: debs/com.lenglengyu.debrepacker-roothide_1.1.0_iphoneos-arm64e.deb
+Size: 46284
+MD5sum: 5b70f8fe687663455b92a58bc567c9d5
+SHA1: 1d31066ce48e6217fed8a8d00f88ba65676e9ceb
+SHA256: 2050432e66395b64e4d20eb2c00d63fd97448caa51e10342d20444b3a44e34f3
+X-DebPush-File-Date: 2026-12-14T13:57:03Z
+
+Package: com.netskao.appdatas
+Name: AppData
+Description: 桌面图标增强插件
+ * 由 Netskao 汉化修改
+ * 桌面图标上滑或下滑或3D长按菜单选择即可唤出图标
+ * View & Manage Applications Data from your Home Screen
+Section: Netskao-Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Author: Fouad Raheb
+Maintainer: Netskao
+Architecture: iphoneos-arm64
+Version: 1.4.4
+Installed-Size: 3772
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Appdata/js.json
+icon: https://TrollStoreX.Github.io/sileodepiction/Appdata/icon.png
+Conflicts: com.netskao.appdata, byg.iosios.net.appdata-rootless, com.dao.appdata
+Filename: debs/com.netskao.appdatas_1.4.4_iphoneos-arm64.deb
+Size: 5048888
+MD5sum: 1ebd5a2cccde19cefc70977f5fca3a02
+SHA1: 0487a8c14b5940383102e0cfa419401abe4265e7
+SHA256: 7f8dca87b919417fa4028f2a0d61b010b963f15d1869d2c90a5875e87932364d
+X-DebPush-File-Date: 2026-12-14T13:48:33Z
+
+Package: com.opa334.ccsupport
+Name: CCSupport
+Depends: mobilesubstrate, firmware (>=11.0)
+Provides: com.ioscreatix.silo
+Replaces: com.ioscreatix.silo
+Conflicts: com.ioscreatix.silo
+Description: Support tweak for CC modules!
+Maintainer: opa334
+Author: opa334
+Section: Tweaks
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
+Architecture: iphoneos-arm64e
+Version: 1.3.13-2-15+debug
+Installed-Size: 716
+Filename: debs/com.opa334.ccsupport_1.3.13-2-15+debug_iphoneos-arm64e.deb
+Size: 78138
+MD5sum: c08c9a3794e51d9d6ec64434f812b2ce
+SHA1: 5be2c804015f0c45ec4661e1e833165972b4b312
+SHA256: 51ff0060cb88235b1e098b8c5a550ed6280313ed29b42d5d4c809109b0e498bc
+X-DebPush-File-Date: 2026-12-14T13:49:43Z
+
+Package: com.roothide.lockdowns
+Name: Lockdown DarkSword
+Description: 该插件可有效防护 DarkSword / Coruna 攻击，保障设备安全
+ * 同时支持 BootStrap 半越狱，BootStrap 需要手动对 Safari 开启注入
+ * JSC security hardening for WebContent process. Configures JavaScriptCore options to eliminate exploit primitives (addrof/fakeobj, JIT type confusion, GC UAF). Three security levels: balanced, strict, maximum.
+Maintainer: roothide
+Author: roothide
+Section: DarkSword
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Installed-Size: 136
+Icon: https://TrollStoreX.Github.io/sileodepiction/Lockdown/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Lockdown/js.json
+Conflicts: com.roothide.lockdown
+Filename: debs/com.roothide.lockdowns_1.0.3_iphoneos-arm64e.deb
+Size: 5376
+MD5sum: 7b20d3afab1c6e99e319063601c2d119
+SHA1: 9ac15b2ad09f0be1aaa269f236eeb1101cf7bf06
+SHA256: 3bd54c0ee5c82f1f7f56df1d43d15061c46d919ff312fd3b317b3dedf119031a
+X-DebPush-File-Date: 2026-12-14T13:54:39Z
+
+Package: com.tigisoftware.filza64bits
+Name: Filza 文件管理器
+Recommends: zip, unzip, gzip, p7zip, unrar, xz-utils
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39, com.tigisoftware.filza64bit
+Description: Filza 文件管理器 RootHide 专用
+ * 支持 RootHide Dopamine、BootStrap 半越狱
+ * 支持解压打包 deb 插件
+Maintainer: TIGI Software
+Author: TIGI Software
+Section: RootHide
+Architecture: iphoneos-arm64e
+Version: 4.0.1-4~roothide
+Pre-Depends: patches-com.tigisoftware.filza64bit(= 4.0.1-4~roothide)
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Filza/js.json
+Icon: https://TrollStoreX.Github.io/sileodepiction/Filza/icon.png
+Filename: debs/com.tigisoftware.filza64bits_4.0.1-4~roothide_iphoneos-arm64e.deb
+Size: 6970916
+MD5sum: 46bbea1723b62c27e10810562042539e
+SHA1: d2a6995632fee7c65f645e935ffd5cdfda8e5fd0
+SHA256: 4d86696f88752f031d455c6532041c01f6facec1e37a73eec15a3c0ec0f43f7b
+X-DebPush-File-Date: 2026-12-14T14:19:01Z
+
+Package: com.udevs.dockx
+Name: DockX
+Depends: mobilesubstrate, preferenceloader, firmware(>=14.0)
+Description: Pasteboard shortcuts on your keyboard dock!
+Maintainer: udevs
+Author: udevs
+Section: Tweaks
+Conflicts: com.restiveconch.actionbar
+Icon: https://udevsharold.github.io/repo/depictions/com.udevs.dockx/icon/icon.png
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.udevs.dockx/depiction.json
+Architecture: iphoneos-arm64
+Version: 2.6.2
+Installed-Size: 2068
+Filename: debs/com.udevs.dockx_2.6.2_iphoneos-arm64.deb
+Size: 421324
+MD5sum: 8171e4c2e0c183339702549d8d922736
+SHA1: c13175b8cc7cab09bf930986b5fdee6eea999d02
+SHA256: a8030df0d19128ee6e010396327f5dcabe0d31885615fab9234580398f46b826
+X-DebPush-File-Date: 2026-12-14T13:49:50Z
+
+Package: com.zqbb.savephotos
+Version: 1.1-1
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Depends: mobilesubstrate
+Section: Tweaks
+Installed-Size: 72
+Description: 全屏截图按钮增加(保存至相册)功能,超过7个按钮时UI补全至7个,强迫症福音~!!!
+Filename: debs/com.zqbb.HelloSnapper3_1.1-1.deb
+Size: 3738
+MD5sum: cdbe25993f72394aa1dc730babdfb076
+SHA1: f8e47d769be77b379208a06332d930a246785213
+SHA256: d8c1a34c4d7bd3f331c28f12a84c000da5715602e908b5b9e6974bb26cabe485
+X-DebPush-File-Date: 2026-12-14T14:01:25Z
+
+Package: ploosh.debstealer
+Name: DebStealer
+Depends: firmware (>= 11.0)
+Architecture: iphoneos-arm64
+Icon: https://repo.ploosh.dev/assets/debstealer.png
+SileoDepiction: https://repo.ploosh.dev/meta/debstealer.json
+Description: steal debs
+Maintainer: Ploosh <me@ploosh.dev>
+Author: Ploosh
+Section: Utilities
+Version: 1.0.4
+Installed-Size: 8
+Filename: debs/ploosh.debstealer_1.0.4_iphoneos-arm64.deb
+Size: 1124
+MD5sum: f5a61a0313fcacbc7b161cd5ad90e6c2
+SHA1: 51b764b281efbe9ab429b29b252b65bb5216d7b4
+SHA256: eac4bbad7277d7d8b40e6ced033dee81ffa1a4c953aed03523b9e337259b61e9
+X-DebPush-File-Date: 2026-12-14T14:03:39Z
+
+Package: xyz.cypwn.filzaswipeselect
+Version: 0.0.4
+Architecture: iphoneos-arm64e
+Maintainer: Korboy <korboybeats@gmail.com>
+Depends: mobilesubstrate (>= 0.9.5000)
+Pre-Depends: rootless-compat (>= 0.9)
+Section: Tweaks
+Installed-Size: 188
+Description: Swipe to multi-select functionality for Filza. No more individually tapping each file to select.
+Filename: debs/xyz.cypwn.filzaswipeselect_0.0.4.deb
+Size: 97306
+MD5sum: adc1df041d85d99652524cc189979fb9
+SHA1: 59238e28daeff2fb778138e721a8d7b11052351c
+SHA256: 98185d1bc53c64464ac3151c6077836e79df0bad689a888a19bd91b1cb82ae34
+X-DebPush-File-Date: 2026-12-14T14:17:30Z
+
+Package: xyz.cypwn.homescreenquickactions
+Maintainer: CyPwn
+Depiction: https://repo.cypwn.xyz/depiction/2566
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2566
+Icon: https://repo.cypwn.xyz/packages/HomeScreenQuickActions-Rootless/icon.png
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.6.5-1
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Description: Control Home Screen Quick Actions on your device.
+Name: Home Screen Quick Actions
+Author: Tomasz Poliszuk
+Filename: debs/xyz.cypwn.homescreenquickactions_1.6.5-1_iphoneos-arm64.deb
+Size: 194906
+MD5sum: d2428507ddc37fc9990e4b022b86c7ad
+SHA1: f917a35357e33560bad1aa7a1e7f7d45a5860aeb
+SHA256: 22adb13a2883b0e1ac3ec3be1013f98077645231dc5fac7c1433f087baed75d1
+X-DebPush-File-Date: 2026-12-14T13:48:39Z
 
