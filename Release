@@ -8,7 +8,7 @@ Components: main
 Description: 
 Date: Tue, 15 Dec 2026 01:38:10 +0800
 NotAutomatic: No
-Icon: file://icons/icon.png
+Icon: file://icon/icon.png
 
 MD5Sum:
  ea32b5c3fa026de62850359466fd9196 32575 Packages
