@@ -115,25 +115,6 @@ SHA1: dafeaecb41082bba9f2975b9151681f5afa14e7e
 SHA256: 297c9699e834751c02c85c3341897b880cbb1bd31d88ea138f31c3298f3c3c98
 X-DebPush-File-Date: 2026-12-14T13:50:38Z
 
-Package: byg.iosios.net.sogouinput.rootless
-Version: 0.1-2
-Section: 软件破解
-Maintainer: 搬运工
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64
-Installed-Size: 168
-Name: 搜狗输入法内购破解-Rootless
-Author: IOSign
-Sponsor: 搬运工
-Icon: https://chinesebuilding.club/pic/cydia.png
-Description: 输入法皮肤内购破解，多款付费皮肤随心购！搬运工源iOSign免费首发，全网第一发此插件支持多巴胺越狱！如需转载请备注搬运工源byg.iosios.net，谢谢！使用方法“点击购买皮肤，出现弹窗时，取消即可！搬运工源，搬你所想！
-Filename: debs/byg.iosios.net.sogouinput.rootless_0.1-2_iphoneos-arm64.deb
-Size: 5032
-MD5sum: c5e23de79861eae7662099bb35a173e8
-SHA1: 251e407048465c42a5e5a6dfbe12bc54e8d939b3
-SHA256: 74a73b8dcfd6d05ba6372b843d0ac6c476a1f35ec2601407757be3de01c2648f
-X-DebPush-File-Date: 2026-12-14T13:55:06Z
-
 Package: cn.llld.biaoji
 Name: 截图标记-rootless
 Author: 来了老弟 X: h_h_x_t
@@ -301,22 +282,6 @@ MD5sum: 61dc35659d2222ee4a54a6e2bc034011
 SHA1: f057380b9e2b59cf2fdf57d99f4c3fdcbe04eaf3
 SHA256: 824f91323d753feaf50e131bfdf6b08851090f2d20be7835f50731e4a68507c7
 X-DebPush-File-Date: 2026-12-14T13:53:29Z
-
-Package: com.dao.tgextra
-Name: TGExtraFE(RootHide)
-Description: 支持Telegram、Swiftgram等的多功能插件，能保存频道限制下载文件、禁用广告等；三指长按（建议在“设置”页面）手势打开设置；或底部「设置」—>长按倒数第三个按钮打开插件；如果打不开，先把语言切换自带的英文或者香港中文等—>再长按倒数第三个按钮。
-Maintainer: choco/waruhachi/TheWinner02/thewinner0217/daodao
-Author: choco/waruhachi/TheWinner02/thewinner0217/daodao
-Section: 嗨-工具
-Conflicts: com.choco.tg
-Architecture: iphoneos-arm64e
-Version: 1.3-3
-Filename: debs/com.dao.tgextra_1.3-3_iphoneos-arm64e.deb
-Size: 6113368
-MD5sum: 24da468795088d8e3cfed640a2b81ce2
-SHA1: 73e308de224b73c7e3a78a52a6088b9a4e91e8ca
-SHA256: 6debe3c8c8311077f5de886ad26424faf720d7dafb5b7b059234c9c2622ae764
-X-DebPush-File-Date: 2026-12-14T13:59:56Z
 
 Package: com.dao.trollstore.cn
 Name: TrollStore 简体中文包(RootHide)
@@ -584,6 +549,43 @@ MD5sum: 5b70f8fe687663455b92a58bc567c9d5
 SHA1: 1d31066ce48e6217fed8a8d00f88ba65676e9ceb
 SHA256: 2050432e66395b64e4d20eb2c00d63fd97448caa51e10342d20444b3a44e34f3
 X-DebPush-File-Date: 2026-12-14T13:57:03Z
+
+Package: com.mrgcgamer.libgcuniversal
+Name: LibGcUniversal
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Description: An awesome library of some sort!!
+Maintainer: MrGcGamer
+Author: MrGcGamer
+Section: Development
+Tag: role::developer
+Architecture: iphoneos-arm64
+Version: 1.7.0
+Installed-Size: 380
+Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64.deb
+Size: 54510
+MD5sum: 58a32a3d0689abb8e4622dedb3f38ccb
+SHA1: a327a6e11310c7128b82d48b2b195b0f24445b68
+SHA256: a1fdb8d5e5062f26113c90c6514ab16585507df8af0c3db00b55e4f51fafaa16
+X-DebPush-File-Date: 2026-12-14T19:35:33Z
+
+Package: com.nan.disablethermalmonitord
+Name: Disable Thermalmonitord
+Section: System
+Author: zhaonan
+Maintainer: zhaonan
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Depends: plutil
+Description: 关闭 thermalmonitord，可能防温控，低电量降频应该失效
+SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.disablethermalmonitord/js.json
+Icon: https://invalidunit.github.io/sileodepiction/default/image_fix.png
+Filename: debs/com.nan.disablethermalmonitord_0.1.0_iphoneos-arm64.deb
+Size: 1224
+MD5sum: c15c68890907f45fe075dbe9b841641e
+SHA1: b02d76331fca9b7735d9d688d32fba3dd51c6ba1
+SHA256: de807a91d4ec7ffc19add24f4f596835c5995d715d118c303d73d80694360188
+X-DebPush-File-Date: 2026-12-14T19:35:57Z
 
 Package: com.netskao.appdatas
 Name: AppData
