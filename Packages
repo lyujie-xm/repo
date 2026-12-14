@@ -746,24 +746,24 @@ SHA256: 741d3ffd332290c12b06a28f12e79443132203876d5539c7dd92ad18ab6a14d3
 X-DebPush-File-Date: 2026-12-14T17:54:53Z
 
 Package: jp.dcsyhi.zetsu
-Version: 1.6.6
+Version: 1.5
 Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: Dcsyhi <dcsyhi1998@gmail.com>
 Author: Dcsyhi <dcsyhi1998@gmail.com>
-Installed-Size: 15227
+Installed-Size: 11004
 Depends: mobilesubstrate,firmware (>=15.0),preferenceloader,com.opa334.ccsupport
 Name: Zetsu
-Description: Multitasking on iOS15 - iOS26.
+Description: Multitasking on iOS15 - iOS16.
 Icon: https://img.chariz.cloud/icon/zetsu/icon@3x.png
 Depiction: https://chariz.com/get/zetsu
 Tag: compatible_min::ios15.0
-Filename: debs/jp.dcsyhi.zetsu_1.6.6_iphoneos-arm64.deb
-Size: 13156708
-MD5sum: 30aec46177527b4834a400e884b76c1b
-SHA1: 52f985a884f8126dba2b19d2d241e283895371a9
-SHA256: 4f80c4d57759f3340a49def8228d9fc45295a036ca28ad12cb9420b64fecc0b6
-X-DebPush-File-Date: 2026-12-14T17:43:12Z
+Filename: debs/jp.dcsyhi.zetsu_1.5_iphoneos-arm64.deb
+Size: 9649724
+MD5sum: c8e64de660e87ed9a15ad664b5bfea07
+SHA1: e359684d77cdc1c30807c8190aeaf01e1c7fad60
+SHA256: 8746cfa1b6d2003a89a25eb6a93522950e8decffda6ccbb09fc8f3b5b9fc6a7c
+X-DebPush-File-Date: 2026-12-14T19:21:02Z
 
 Package: ploosh.debstealer
 Name: DebStealer
