@@ -1,0 +1,20 @@
+Origin: Rolex Repo
+Label: Rolex Repo
+Suite: stable
+Version: 1.0
+Codename: Rolex
+Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
+Components: main
+Description: 
+Date: Mon, 14 Dec 2026 21:02:34 +0800
+NotAutomatic: No
+
+MD5Sum:
+ 23f2b549ee748785699cfdd834265c9b 1492 Packages
+ 3f67b39d5ebb7633c3eaa6c90b010099 1086 Packages.gz
+SHA1:
+ e67388b6d84658a4909f48f6fd190f015fa33a58 1492 Packages
+ 4909f28f415153e2a7ea270ba1fdb2c04a492ab1 1086 Packages.gz
+SHA256:
+ 9cc4d68cc8364821b75d4880ce8758119924a7c86161bb84807852ab31f65edb 1492 Packages
+ d85ba37ea9af2d41b37bf23b9d380444d5eb42180c04b6422801fc0500a671a3 1086 Packages.gz
