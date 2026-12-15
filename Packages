@@ -767,6 +767,24 @@ SHA1: e359684d77cdc1c30807c8190aeaf01e1c7fad60
 SHA256: 8746cfa1b6d2003a89a25eb6a93522950e8decffda6ccbb09fc8f3b5b9fc6a7c
 X-DebPush-File-Date: 2026-12-14T19:21:02Z
 
+Package: org.coolstar.sileo
+Name: Sileo
+Version: 5.2.0-27
+Author: Amy While & Axs <me@anamy.gay>
+Maintainer: Amy While <me@anamy.gay>
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Architecture: iphoneos-arm64
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Section: Axs-Tweaks
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
+Filename: debs/org.coolstar.sileo_5.2.0-27_iphoneos-arm64.deb
+Size: 2793368
+MD5sum: 2ff3789bfdcbfdb66c657cb557083375
+SHA1: 6f40aede4eb7776326879d79c5c06fab1e94aad5
+SHA256: c58150953f79fb5346b8012febfacb0262c5ec32bb4dda68b8b4b790240b29d9
+X-DebPush-File-Date: 2026-12-15T10:13:07Z
+
 Package: ploosh.debstealer
 Name: DebStealer
 Depends: firmware (>= 11.0)
