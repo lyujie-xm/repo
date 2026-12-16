@@ -532,6 +532,23 @@ SHA1: fa81f24f85f93e3a40e6c266d3e6709e279ba061
 SHA256: 47ad012cd3c299b27cac3fce18cbd48a5e487e85bdfadada1b798102edff07cc
 X-DebPush-File-Date: 2026-12-14T14:00:34Z
 
+Package: com.lclrc.hideiconlabels
+Name: HideIconLabels
+Depends: mobilesubstrate
+Description: Same as the title
+Maintainer: SquidForce <lclrc.3@gmail.com>
+Author: SquidForce <lclrc.3@gmail.com>
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Installed-Size: 168
+Filename: debs/com.lclrc.hideiconlabels_0.0.1_iphoneos-arm64.deb
+Size: 2716
+MD5sum: fc2995327b0e1ecbd70b58fb33237153
+SHA1: 843c8532242a615f7f32bca3284cf3b02a8502d4
+SHA256: 69eb5457ac5238248f1cfc56ce8dad9ebc4b3a618eb4dacddacf3021be14fd00
+X-DebPush-File-Date: 2026-12-16T16:49:08Z
+
 Package: com.lenglengyu.debrepacker-roothide
 Name: DebRepacker可视化重打包-Roothide
 Description: 列出全部已安装deb，可视化多选并在设备本地重打包。适用于Roothide越狱（iOS 15+）。
@@ -630,6 +647,24 @@ MD5sum: c08c9a3794e51d9d6ec64434f812b2ce
 SHA1: 5be2c804015f0c45ec4661e1e833165972b4b312
 SHA256: 51ff0060cb88235b1e098b8c5a550ed6280313ed29b42d5d4c809109b0e498bc
 X-DebPush-File-Date: 2026-12-14T13:49:43Z
+
+Package: com.p2kdev.screenshotactions
+Name: ScreenshotActions
+Depends: firmware (>= 11.0), mobilesubstrate
+Description: Add Quick Actions to the screenshot preview!
+Maintainer: P2KDev <p2kdev@gmail.com>
+Author: P2KDev <p2kdev@gmail.com>
+Section: Tweaks
+Icon: file:///Library/Application Support/ScreenshotActions/icon.png
+Architecture: iphoneos-arm64
+Version: 1.2
+Installed-Size: 180
+Filename: debs/com.p2kdev.screenshotactions_1.2_iphoneos-arm64.deb
+Size: 18968
+MD5sum: c3ba78eab772e3959c606611bc604f37
+SHA1: 6ace988698d9d2ab408f3ccd0ae0dff408820175
+SHA256: b72ea7202953a20abc37ad93d568107574234c661e9541197612e22689654c51
+X-DebPush-File-Date: 2026-12-16T16:49:14Z
 
 Package: com.roothide.lockdowns
 Name: Lockdown DarkSword
@@ -880,4 +915,24 @@ MD5sum: d2428507ddc37fc9990e4b022b86c7ad
 SHA1: f917a35357e33560bad1aa7a1e7f7d45a5860aeb
 SHA256: 22adb13a2883b0e1ac3ec3be1013f98077645231dc5fac7c1433f087baed75d1
 X-DebPush-File-Date: 2026-12-14T13:48:39Z
+
+Package: xyz.cypwn.panoramicview
+Maintainer: CyPwn
+Depiction: https://repo.cypwn.xyz/depiction/3771
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3771
+Icon: https://repo.cypwn.xyz/packages/PanoramicView-Rootless/icon.png
+Version: 1.2.8k
+Name: PanoramicView
+Description: Two apps, full size, one swipe apart.
+Author: 82Flex
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.panoramicview
+Architecture: iphoneos-arm64
+Filename: debs/xyz.cypwn.panoramicview_1.2.8k_iphoneos-arm64.deb
+Size: 1707436
+MD5sum: 915bf6d105c3f6490790d95fdf5844ae
+SHA1: c5a4f333379c6ada5a16c657d0c7367f9275868e
+SHA256: 3167d296281312e6e1b1fb534c21ea5feac7669cb05778102134437ad38cacf9
+X-DebPush-File-Date: 2026-12-16T15:48:38Z
 
