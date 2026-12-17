@@ -6,15 +6,15 @@ Codename: 轻悦
 Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
 Description: 
-Date: Thu, 17 Dec 2026 23:52:49 +0800
+Date: Fri, 18 Dec 2026 00:47:51 +0800
 NotAutomatic: No
 
 MD5Sum:
- fe026ca14b87d5d1a464b12fa1d88d88 18838 Packages
- cc83d85f1c87160c634a33fbc2328ced 7217 Packages.gz
+ e12a7864585d7b907c945744718c09b4 5592 Packages
+ 51af1897d55bfbdb62a9df0a6806f42f 2518 Packages.gz
 SHA1:
- e72cbf955f065b36901977986d2cdbc8d9b9b95e 18838 Packages
- aa23d3089860646d1d77c10a60ab90230e5db529 7217 Packages.gz
+ 59f223068e53c6de55f2475904f2e19bf2cfde9c 5592 Packages
+ e51fbf6ce146f74a7e37d053b96f5c33dc7c7b12 2518 Packages.gz
 SHA256:
- 800cc0232a15eabbfc7fa7271e5bb3a655420cb6e55e8edc8a99a009f0f5b2e9 18838 Packages
- df66fa43a88ea58bd5b07cf7ac8efdc6bf4dbdc188e2b37b330deb347c2a1846 7217 Packages.gz
+ 1196f55ef4371ad8aff4b57de3b3232dc7a21e815e550a832addbf40d721e86c 5592 Packages
+ 2afea8eb7c4281500d42355aeca4fc203322509d611b3d3a82eef639a6b881b3 2518 Packages.gz
