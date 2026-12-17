@@ -246,6 +246,25 @@ SHA1: fbf227feb99602035f38a996af035a7d9936fd48
 SHA256: 260dce95397f44f06a756a6f8740a17024f2b7c8d4f541ca280652363da0aac0
 X-DebPush-File-Date: 2026-12-14T15:52:43Z
 
+Package: com.Axs.filzaswipeselect
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Name: Filza滑动多选
+Description: Filza 支持滑动多选文件，告别逐个点击
+Depends: mobilesubstrate (>= 0.9.5000)
+Installed-Size: 184
+Section: 应用程序
+Maintainer: Axs
+Author: korboy
+Icon: https://axs66.github.io/pro/icon/filza.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/filzaswipeselect/js.json
+Filename: debs/com.axs.filzaswipeselect_0.0.2_iphoneos-arm64.deb
+Size: 8680
+MD5sum: 08c0fb954591d22031208f0b2d9975b3
+SHA1: 2572d732bd5edc5fb950a6da5b39f95397d4c7e4
+SHA256: 9db85b70f62236844c1d2b6589865f4424a303382f04c898eaa0e40f0e5293ab
+X-DebPush-File-Date: 2026-12-17T04:36:24Z
+
 Package: com.brend0n.qqmusicdesktoplyrics
 Name: DesktopLyrics
 Depends: mobilesubstrate, com.rpetrich.rocketbootstrap (>= 1.0.2) | firmware (>= 15.0), preferenceloader
