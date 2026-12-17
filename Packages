@@ -265,6 +265,32 @@ SHA1: 2572d732bd5edc5fb950a6da5b39f95397d4c7e4
 SHA256: 9db85b70f62236844c1d2b6589865f4424a303382f04c898eaa0e40f0e5293ab
 X-DebPush-File-Date: 2026-12-17T04:36:24Z
 
+Package: com.axs.yincamera
+Name: 高端摄隐
+Description: 摄隐 - 高端后台/锁屏静默录像插件。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 切摄像头：prefs:root=camera_switch
+Maintainer: Axs
+Author: Axs
+Section: Axs-Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/yincamera/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-13
+Installed-Size: 552
+Filename: debs/com.axs.yincamera_5.2.0-13_iphoneos-arm64.deb
+Size: 76368
+MD5sum: 403e5855a09ad732cafce84a01090d11
+SHA1: e0cd80a049fbff824c98a36d8a122cf6167e96bd
+SHA256: 66a0cdcfe15753afee524dfc5a73ac811c94927a4ca529b92c5863abd2ec8555
+X-DebPush-File-Date: 2026-12-17T14:45:46Z
+
 Package: com.brend0n.qqmusicdesktoplyrics
 Name: DesktopLyrics
 Depends: mobilesubstrate, com.rpetrich.rocketbootstrap (>= 1.0.2) | firmware (>= 15.0), preferenceloader
@@ -338,6 +364,27 @@ MD5sum: ec12becce7b358525f3072db39819134
 SHA1: d8efaa82ac1bd75fc04fa6e2f97314c5a39672c6
 SHA256: fd17a6297489f857968919576f3d70947ea888a8a62055eb0919a6c582aadcd0
 X-DebPush-File-Date: 2026-12-14T13:57:10Z
+
+Package: com.exile90.icleanerpros
+Section: Bootstrap
+Maintainer: Ivano Bilenchi
+Architecture: iphoneos-arm64
+Version: 7.10.0
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Description: iCleaner Pro
+ * 垃圾清理工具，启动项管理等
+ * The first real iOS system cleanup and management utility
+Author: Ivano Bilenchi
+Name: iCleaner Pro
+Icon: https://TrollStoreX.Github.io/sileodepiction/iCleanerPro/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/iCleanerPro/js.json
+Conflicts: com.exile90.icleanerpro, org.altervista.exilecom.icleaner
+Filename: debs/com.exile90.icleanerpros_7.10.0_iphoneos-arm64.deb
+Size: 977640
+MD5sum: af1013a03f20c26c3047a4ef80ada523
+SHA1: 6aa1d4102944e830795db132fce3d5e72dd8d5f2
+SHA256: 94fb4a83e97aad7be17bf2a477d70f5256043b991e1a0884cb9198a95fed01cd
+X-DebPush-File-Date: 2026-12-17T04:44:52Z
 
 Package: com.foxfort.skinnymenu
 Name: SkinnyMenu
@@ -684,6 +731,26 @@ MD5sum: c3ba78eab772e3959c606611bc604f37
 SHA1: 6ace988698d9d2ab408f3ccd0ae0dff408820175
 SHA256: b72ea7202953a20abc37ad93d568107574234c661e9541197612e22689654c51
 X-DebPush-File-Date: 2026-12-16T16:49:14Z
+
+Name: BlurryBadges (iOS 13+)
+Package: com.ps.blurrybadges
+Conflicts: org.thebigboss.blurrybadges, com.spicat.blurrybadges
+Author: PoomSmart
+Maintainer: PoomSmart
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Section: Tweaks
+Description: Colored blur for SpringBoard icon badges.
+Depiction: https://poomsmart.github.io/repo/depictions/blurrybadges.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/blurrybadges.json
+Architecture: iphoneos-arm64
+Version: 1.5.5
+Installed-Size: 436
+Filename: debs/com.ps.blurrybadges_1.5.5_iphoneos-arm64.deb
+Size: 43292
+MD5sum: ed8e307464dd7a41c5c24912ef098a9d
+SHA1: 78aeaecee895f5dbce2a6b3fdbece617bde50b59
+SHA256: ca7aa8babc221e9c9ee47540eb69d401218c073741392cb27f28f15a5eda8f17
+X-DebPush-File-Date: 2026-12-17T14:45:39Z
 
 Package: com.roothide.lockdowns
 Name: Lockdown DarkSword
