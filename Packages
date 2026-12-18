@@ -17,25 +17,6 @@ SHA1: 97ba1d6b6cde61ba31a32b96ecd8087ba62df766
 SHA256: de949fec92e27e7ff5341e0172445563f8c372f69f32d70c498c79ec13ecbb5d
 X-DebPush-File-Date: 2026-12-17T17:03:43Z
 
-Package: byg.iosios.net.calculatorhistory
-Version: 1.2
-Section: 系统增强
-Maintainer: 搬运工
-Depends: mobilesubstrate
-Architecture: iphoneos-arm64
-Installed-Size: 240
-Name: 计算器添加历史
-Author: Donato Fiore
-Sponsor: 搬运工
-Icon: https://chinesebuilding.club/pic/cydia.png
-Description: 让自带计算器可以查看历史计算过程和结果，非常不错的一款插件，大家可以试试！搬运工源，万古长青，永久免费，越狱必加！
-Filename: debs/byg.iosios.net.calculatorhistory_1.2_iphoneos-arm64.deb
-Size: 43782
-MD5sum: 5d135bff10ab31ebff58372e39406faa
-SHA1: 3337035237e417cb576cb85d2acf17587476f4cf
-SHA256: bccd7675978d313449254e014970d3e8e4e3faa4a1093d705a566e6fd11fc24b
-X-DebPush-File-Date: 2026-12-17T17:03:43Z
-
 Package: byg.iosios.net.denyphotoalbumsllld.rootless
 Version: 1.2.1
 Priority: optional
@@ -290,6 +271,33 @@ MD5sum: 403e5855a09ad732cafce84a01090d11
 SHA1: e0cd80a049fbff824c98a36d8a122cf6167e96bd
 SHA256: 66a0cdcfe15753afee524dfc5a73ac811c94927a4ca529b92c5863abd2ec8555
 X-DebPush-File-Date: 2026-12-17T17:03:43Z
+
+Package: com.axs.yincamera
+Name: 高端摄隐
+Description: 摄隐 - 高端后台/锁屏静默录像插件。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ * 总开关：prefs:root=camera_toggle 
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 切摄像头：prefs:root=camera_switch
+Maintainer: Axs
+Author: Axs
+Section: Axs-Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/yincamera/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-16
+Installed-Size: 552
+Filename: debs/com.axs.yincamera_5.2.0-16_iphoneos-arm64.deb
+Size: 78832
+MD5sum: a81dc256209b3bb5431e9f366acc0c14
+SHA1: bd5c772a205b0c7fd7edfa7b949cb93b4ecb2086
+SHA256: c71acacda6627863e585d7afa6dc177864d046202cfe0a08da61dedc9d04a49e
+X-DebPush-File-Date: 2026-12-18T07:38:57Z
 
 Package: com.brend0n.qqmusicdesktoplyrics
 Name: DesktopLyrics
