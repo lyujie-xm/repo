@@ -299,6 +299,33 @@ SHA1: bd5c772a205b0c7fd7edfa7b949cb93b4ecb2086
 SHA256: c71acacda6627863e585d7afa6dc177864d046202cfe0a08da61dedc9d04a49e
 X-DebPush-File-Date: 2026-12-18T07:38:57Z
 
+Package: com.axs.yincamera
+Name: 高端摄隐
+Description: 摄隐 - 高端后台/锁屏静默录像插件。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ * 总开关：prefs:root=camera_toggle 
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 切摄像头：prefs:root=camera_switch
+Maintainer: Axs
+Author: Axs
+Section: Axs-Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/yincamera/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-21
+Installed-Size: 604
+Filename: debs/com.axs.yincamera_5.2.0-21_iphoneos-arm64.deb
+Size: 83086
+MD5sum: 507adf8664695b053680d6395756fe70
+SHA1: f7e946188985a6b520801b34e2954762c08ae2ab
+SHA256: 4e768e883645f93770d76d85009d35883f1fb15eacfef81a84736e91d2aa9f2a
+X-DebPush-File-Date: 2026-12-18T14:08:36Z
+
 Package: com.brend0n.qqmusicdesktoplyrics
 Name: DesktopLyrics
 Depends: mobilesubstrate, com.rpetrich.rocketbootstrap (>= 1.0.2) | firmware (>= 15.0), preferenceloader
