@@ -1,3 +1,23 @@
+Package: acreson.rootless.cj.atria
+Version: 2.2.1
+Section: 系统增强
+Maintainer: 搬运工
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader, ws.hbang.alderis (>= 1.1)
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro
+Architecture: iphoneos-arm64
+Installed-Size: 724
+Name: Atria桌面自定义布局-Rootless
+Author: Acreson
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 本插件2.2版本是由国人汉化修复的，更适合国人宝宝体质，搬运工源里还有个1.4.1版本是原作者修复更新的，大家自行选择！本插件可以自定义桌面图标布局，5×5、4×4都可以，还可以缩小图标大小，美化桌面，非常的nice！喜欢的小伙伴们可不能错过啦！三击桌面也可以进入设置项，搬运工源，一个抵一万个，缷载那些有毒源，越狱更稳定！祝小伙伴们玩的开心！
+Filename: debs/acreson.rootless.cj.atria_2.2.1_iphoneos-arm64.deb
+Size: 205386
+MD5sum: 4dde9dad5a7eee57d41d78ca217041d9
+SHA1: a511ffd572fd15cb16c72758fbe2b2aacfc59f0b
+SHA256: 5b8232642f56c6bac4c5ae178e3682ff28d15b5ee6f12f4a893e91bff4a2b286
+X-DebPush-File-Date: 2026-12-21T11:27:05Z
+
 Package: byg.iosios.net.betterccbrightness
 Version: 1.0.2
 Section: 杂七杂八
@@ -980,6 +1000,30 @@ MD5sum: a7c35259aeb9dd584ca61c6bfd4774b2
 SHA1: dc3c9e769f3ca77af8a4daa1ef0b5ce0154d2cde
 SHA256: b8b934b4c1d2da649044997f01b7bf995afbdb732e653b2b35368deb354e1882
 X-DebPush-File-Date: 2026-12-17T17:03:43Z
+
+Package: ws.hbang.alderis
+Name: Alderis Color Picker
+Depends: firmware (>= 12.0), firmware (>= 12.2) | org.swift.libswift (>= 5.0), uikittools
+Replaces: org.thebigboss.libcolorpicker, me.nepeta.libcolorpicker
+Provides: org.thebigboss.libcolorpicker (= 99.0), me.nepeta.libcolorpicker (= 99.0)
+Description: Color picker support library for tweaks
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Author: HASHBANG Productions <support@hbang.ws>
+Section: Development
+Depiction: https://chariz.com/get/alderis
+Icon: https://img.chariz.cloud/icon/alderis/icon@3x.png
+Support: https://hashbang.productions/support/
+Tag: role::developer, compatible_min::ios12.0
+dev: hbang
+Architecture: iphoneos-arm64e
+Version: 1.2.3-8+debug
+Installed-Size: 6016
+Filename: debs/ws.hbang.alderis_1.2.3-8+debug_iphoneos-arm64e.deb
+Size: 857360
+MD5sum: 163162fd0db44b348478d1973d8576ea
+SHA1: ee9d931f1a598cbcc57a4757bb939fa2edd07204
+SHA256: 23338feb0fa8f0adbdd3ae843df1d191e18bd9450ef1e813983584cf0f094575
+X-DebPush-File-Date: 2026-12-21T11:27:01Z
 
 Package: ws.hbang.common
 Name: Cephei Tweak Support
