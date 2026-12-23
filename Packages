@@ -1085,3 +1085,23 @@ SHA1: c5a4f333379c6ada5a16c657d0c7367f9275868e
 SHA256: 3167d296281312e6e1b1fb534c21ea5feac7669cb05778102134437ad38cacf9
 X-DebPush-File-Date: 2026-12-17T17:03:43Z
 
+Package: xyz.cypwn.panoramicview
+Maintainer: CyPwn
+Depiction: https://repo.cypwn.xyz/depiction/3778
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3778
+Icon: https://repo.cypwn.xyz/packages/PanoramicView-Rootless/icon.png
+Version: 1.2.9k
+Name: PanoramicView
+Description: Two apps, full size, one swipe apart.
+Author: 82Flex
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.panoramicview
+Architecture: iphoneos-arm64
+Filename: debs/xyz.cypwn.panoramicview_1.2.9k_iphoneos-arm64.deb
+Size: 1710522
+MD5sum: 67c7ec14032f977f35d384bc51fa221e
+SHA1: 41a9c15d4786683647989e6a2ac79796d761a83e
+SHA256: 5e97c3dfddc4425fbf7a15f5f1e7fdfa84ebe447c2e7abcdf6f201b020468e1c
+X-DebPush-File-Date: 2026-12-22T09:39:23Z
+
