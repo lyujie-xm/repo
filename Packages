@@ -77,6 +77,24 @@ SHA1: 7d9cdd13e1164b341af962fd1bf00d8586e26fdd
 SHA256: 7ee8a21983866e14e7961f982edd05e7acc2f3985921beb967dfe29be7453ea7
 X-DebPush-File-Date: 2026-12-17T17:03:43Z
 
+Package: byg.iosios.net.iapstorefugu-rootless
+Version: 0.0.2
+Section: 软件破解
+Maintainer: 搬运工
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Name: 内购神器IAPStore-Rootless
+Author: lly
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: App Store需要付费的软件可以先试试此内购插件，弹窗付款点取消即可，如果不行，那就是破解不了！放弃吧！
+Filename: debs/byg.iosios.net.iapstorefugu-rootless_0.0.2_iphoneos-arm64.deb
+Size: 66082
+MD5sum: f5871a0876444b3d534fc498478b7a09
+SHA1: a4904abd74e3c9b79e82d29fbff368365108de64
+SHA256: 6b3fd8fc9533bb616abb8db87cb4db5557b11cdc68f3431515cdc3105b28f021
+X-DebPush-File-Date: 2026-12-23T05:39:57Z
+
 Package: byg.iosios.net.onesettings
 Version: 2.2.1
 Section: 杂七杂八
@@ -115,6 +133,25 @@ MD5sum: e19dd6684286b21f26c847d8aa5ab97c
 SHA1: dafeaecb41082bba9f2975b9151681f5afa14e7e
 SHA256: 297c9699e834751c02c85c3341897b880cbb1bd31d88ea138f31c3298f3c3c98
 X-DebPush-File-Date: 2026-12-17T17:03:43Z
+
+Package: byg.iosios.net.satella
+Version: 1.9.0
+Section: 软件破解
+Maintainer: 搬运工
+Depends: firmware (>= 13.0), preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64
+Installed-Size: 456
+Name: Satella内购破解-Rootless
+Author: Paisseon
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: Modern in-app purchase cracker内购破解插件，可以破解一些小众软件，支付宝，淘宝都不行！安装之后去设置里打开第一个按扭即可！大部分都破解不了，请知悉！
+Filename: debs/byg.iosios.net.satella_1.9.0_iphoneos-arm64.deb
+Size: 112204
+MD5sum: 3d25cc45367ae0bcb11cf1dec253a90a
+SHA1: 82b205400fd6e2b6442ebb5d295c3410ab4a1991
+SHA256: 65c28ed1a3f3d8e5196d0bdd99a3d94ae9cbb75df6dcd6dceb1bbf4c9a2527cf
+X-DebPush-File-Date: 2026-12-23T05:39:37Z
 
 Package: cn.llld.biaoji
 Name: 截图标记-rootless
