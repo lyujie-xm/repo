@@ -287,23 +287,6 @@ SHA1: 587079e4eb2062d4d28ba9856e2bada42dd4564f
 SHA256: 3e7a53219b430522e39ebea475157b5a123190b0bad1e46ec3bf8bdc3bb0ab91
 X-DebPush-File-Date: 2026-12-17T17:03:43Z
 
-Package: com.Axs.encore-lite
-Name: Encore Lite
-Version: 0.6.1
-Architecture: iphoneos-arm64e
-Section: Tweaks
-Maintainer: px86
-Author: px86
-Depends: firmware (>= 15.0), ellekit (>= 1.2), com.axs.appsyncunified | ai.akemi.appsyncunified, ldid, launchctl
-Description: 在装有 iOS 15、iOS 16 或 iOS 17.0 至 17.3.1 的越狱 iPhone 或 iPad 上运行需要更新 iOS（最高 iOS 27）的 App Store 应用。像往常一样从App Store获取应用程序。Encore Lite让您的iPhone安装它，然后在手机上进行调整，以便打开。每次安装或更新后，这需要一点时间，在此之前打开应用程序会说明这一点。并非每个应用程序都能用。
-Installed-Size: 75214
-Filename: debs/com.axs.encore-lite_0.6.1_iphoneos-arm64e.deb
-Size: 12189540
-MD5sum: de33152d0e9a0e92e0ba6b49872a2e6d
-SHA1: d553e17a5481628da190279b01930545657f482a
-SHA256: 1f33018a9a0e6789fb10585d64e6d8e845d55cd95d38dde3dd7d07fd2a57c890
-X-DebPush-File-Date: 2026-12-30T08:26:35Z
-
 Package: com.Axs.filzacrack
 Name: Filza Crack
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -960,6 +943,29 @@ MD5sum: 1751150cd474aa50ff0f747272d0a6d8
 SHA1: d40c1bc63b1cb61cb3fd2dd18b5ea39ab9f606be
 SHA256: 42f539dc5c21251f0b5cdfd22d65496d73e1db34ee676f7f567c20f353199490
 X-DebPush-File-Date: 2026-12-17T17:03:43Z
+
+Package: dev.px86.encore-lite
+Name: Encore Lite
+Version: 0.6.8
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Author: px86
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Installed-Size: 78877
+Filename: debs/dev.px86.encore-lite_0.6.8_iphoneos-arm64e.deb
+Size: 10230492
+MD5sum: 5e6115a874219de2cd1809ee655ad142
+SHA1: 7270a49023488509aff6006b7d0a698f649a7de3
+SHA256: 3b8c4c3923bfe1de797d68c60da1ead17639b8bc90435ee3608b3b31d10b377c
+X-DebPush-File-Date: 2026-12-31T06:01:01Z
 
 Package: eg.anubistweaks.neatmenu
 Name: Neatmenu
